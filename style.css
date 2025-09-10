@@ -1,25 +1,43 @@
   body {
       font-family: Arial, sans-serif;
       max-width: 400px;
-      margin: 40px auto
+      margin: 40px auto;
+      background-image: url();
   }
 
   .card {
-      border: 1px solid #ccc;
-      padding: 20px;
-      border-radius: 6px
+      border-radius: 6px;
+      background-color: rgba(255, 255, 255, 0.527);
+      width: 450px;
+      height: 250px;
+      margin-top: 250px;
   }
 
   input {
-      width: 100%;
+      width: 75%;
       padding: 8px;
-      margin: 6px 0
+      margin: 6px  0;
+      background-color: white;
+      border-radius: 8px;
+      margin-left: 40px;
   }
 
   button {
-      padding: 8px 12px
+      padding: 8px 12px;
+      margin-top:15px;
+      background-color: gray;
+      color: white;
+      width: 80%;
+      border-radius: 8px;
+      margin-left: 40px;
   }
 
   .msg {
-      color: red
+      color: red;
+  }
+
+  .login {
+    display: flex;
+    margin-right: auto;
+    margin-left: auto;
   }
